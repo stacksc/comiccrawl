@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+@theme { --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif; }
+
+@layer base {
+  html { @apply bg-[#0b0f17] text-zinc-100 antialiased; }
+  body { min-height: 100vh; background: radial-gradient(ellipse 80% 320px at 50% -60px, rgb(245 158 11 / 0.16), transparent 75%), #0b0f17; background-repeat: no-repeat; }
+  ::selection { @apply bg-amber-500/30; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-amber-400; }
+}
+@layer components {
+  .menu { @apply rounded-xl border border-slate-600/40 bg-slate-900/95 shadow-2xl shadow-black/60 backdrop-blur-md; }
+  .bar { background: linear-gradient(90deg, #b45309, #fcd34d); transition: width .5s ease; }
+  .card { @apply rounded-xl border border-slate-700/50 bg-slate-900/50; }
+  .card-hover { @apply transition duration-200 hover:-translate-y-px hover:border-amber-400/40 hover:bg-slate-900/80; }
+  .input { @apply w-full rounded-lg border border-slate-700/60 bg-slate-900/60 px-3 py-2 text-zinc-100 text-sm placeholder:text-zinc-500 focus:border-amber-500 focus:ring-4 focus:ring-amber-500/15 focus:outline-none; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-amber-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-amber-400 disabled:opacity-50; }
+  .chip { @apply inline-flex items-center rounded-full border border-zinc-700 bg-zinc-800/60 px-2 py-0.5 text-xs text-zinc-300; }
+}
+.leaflet-container { background: #0b0f17; font-family: inherit; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #18181b; color: #f4f4f5; }
+.leaflet-popup-content a { color: #fcd34d; }
+.leaflet-tile-pane { filter: invert(1) hue-rotate(195deg) brightness(0.8) contrast(0.95) saturate(0.55); }
+.leaflet-control-zoom a { background: #18181b !important; color: #e4e4e7 !important; border-color: #3f3f46 !important; }
+.leaflet-control-attribution { background: rgb(11 15 23 / 0.7) !important; color: #71717a !important; }
+.leaflet-control-attribution a { color: #a1a1aa !important; }
+.marker-cluster-small, .marker-cluster-medium, .marker-cluster-large { background: none !important; }
+.pin { display: block; width: 14px; height: 14px; margin: 2px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fef3c7, #f59e0b 60%, #b45309);
+  box-shadow: 0 0 0 2px rgb(11 15 23 / 0.7), 0 0 12px 3px rgb(245 158 11 / 0.5); transition: transform .15s; }
+.pin { position: relative; }
+.leaflet-marker-icon:hover .pin { transform: scale(1.4); box-shadow: 0 0 0 2px rgb(11 15 23 / 0.7), 0 0 20px 7px rgb(251 113 133 / 0.85); }
+/* Orbs: every pin gives off a soft ring that swells and fades; shows starting within a week pulse faster and brighter.
+   Delays are staggered so pins don't pulse in step. (Pins hidden inside a cluster badge aren't in the page at all.) */
+.pin::before { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid rgb(251 113 133 / 0.55); animation: orb 3.4s ease-out infinite; pointer-events: none; }
+.pin-soon::before { border-color: rgb(253 164 175 / 0.95); border-width: 3px; animation-duration: 1.9s; }
+.leaflet-marker-icon:nth-child(3n) .pin::before { animation-delay: .9s; }
+.leaflet-marker-icon:nth-child(3n+1) .pin::before { animation-delay: 1.8s; }
+@keyframes orb { from { transform: scale(.8); opacity: 1; } to { transform: scale(3); opacity: 0; } }
+.pin-hot { transform: scale(1.6); background: radial-gradient(circle at 35% 35%, #fff, #67e8f9 60%, #0891b2);
+  box-shadow: 0 0 0 2px rgb(11 15 23 / 0.7), 0 0 22px 7px rgb(103 232 249 / 0.8); }
+.pin-hot::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid rgb(103 232 249 / 0.9); animation: ping 1.4s ease-out infinite; }
+@keyframes ping { from { transform: scale(.6); opacity: .9; } to { transform: scale(2.2); opacity: 0; } }
+.clus { position: relative; animation: glow 3s ease-in-out infinite; }
+.clus::before { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 2px solid rgb(251 113 133 / 0.7); animation: orb 3.2s ease-out infinite; pointer-events: none; }
+.leaflet-marker-icon:nth-child(3n) .clus::before { animation-delay: 1s; }
+.leaflet-marker-icon:nth-child(3n+1) .clus::before { animation-delay: 2s; }
+@keyframes glow { 50% { box-shadow: 0 0 26px 8px rgb(245 158 11 / 0.55); } }
+@media (prefers-reduced-motion: reduce) { .pin::before, .pin-hot::after, .clus, .clus::before { animation: none; } .pin::before { opacity: .5; } }
+.pin-center { display: block; width: 12px; height: 12px; margin: 2px; border-radius: 50%; background: #f59e0b; box-shadow: 0 0 0 3px rgb(245 158 11 / 0.25); }
+.clus { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%; font-size: 12px; font-weight: 700; color: #1a1005;
+  background: radial-gradient(circle at 35% 30%, #fcd34d, #d97706); border: 2px solid rgb(224 242 254 / 0.8); box-shadow: 0 0 18px 4px rgb(245 158 11 / 0.4); }
+.scroll-thin { scrollbar-width: thin; scrollbar-color: rgb(245 158 11 / 0.35) transparent; }
+input, button, textarea { font: inherit; }
+
+/* Vinyl: grooves and a labelled centre spin; the sheen overlay stays put, so it reads as a shiny disc catching a light */
+.vinyl { position: relative; width: var(--s, 120px); height: var(--s, 120px); border-radius: 50%; flex: none;
+  box-shadow: 0 0 calc(var(--s, 120px) * .22) calc(var(--s, 120px) * .04) rgb(245 158 11 / 0.28), 0 0 calc(var(--s, 120px) * .7) calc(var(--s, 120px) * .1) rgb(245 158 11 / 0.10); }
+.vinyl-disc { position: absolute; inset: 0; border-radius: 50%; animation: spin var(--spin, 40s) linear infinite;
+  background:
+    radial-gradient(circle, #0b0f17 0 2.2%, transparent 2.6%),
+    repeating-radial-gradient(circle at 50% 50%, rgb(255 255 255 / 0.05) 0 1px, transparent 2px 4px),
+    conic-gradient(from 0deg, #94a3b8, #e2e8f0 8%, #64748b 16%, #cbd5e1 25%, #475569 36%, #e2e8f0 47%, #64748b 58%, #cbd5e1 70%, #334155 82%, #e2e8f0 92%, #94a3b8);
+  background-color: #94a3b8; }
+.vinyl-label { position: absolute; left: 32%; top: 32%; width: 36%; height: 36%; border-radius: 50%;
+  background: radial-gradient(circle, #0b0f17 0 6%, transparent 6.5%), conic-gradient(from 20deg, #fcd34d, #f59e0b 30%, #b45309 55%, #fcd34d 80%, #fcd34d); }
+.vinyl-disc::after { content: ""; position: absolute; left: 62%; top: 47%; width: 3.2%; height: 3.2%; border-radius: 50%; background: #fef3c7; opacity: .85; }
+.vinyl-sheen { position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+  background: conic-gradient(from -35deg, transparent 0 6%, rgb(255 255 255 / 0.30) 12%, transparent 20%, transparent 52%, rgb(255 255 255 / 0.22) 62%, transparent 70%, transparent 100%);
+  mix-blend-mode: screen; animation: sheen 9s ease-in-out infinite alternate; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes sheen { from { opacity: .55; } to { opacity: 1; } }
+.vinyl-hero { --s: 300px; position: absolute; top: 3rem; right: -130px; z-index: 0; pointer-events: none; opacity: .4; }
+@media (min-width: 1536px) { .vinyl-hero { --s: 460px; top: 2rem; right: -120px; opacity: .95; } }
+@media (prefers-reduced-motion: reduce) { .vinyl-disc, .vinyl-sheen { animation: none; } }
+
+/* Coin art: a big gold coin turning slowly off the right edge, a glint across its face, and a small one in the header */
+.coin-hero { position: absolute; top: 2.5rem; right: -110px; width: 280px; z-index: 0; pointer-events: none; opacity: .4;
+  filter: drop-shadow(0 0 30px rgb(245 158 11 / 0.4)); animation: wobble 6s ease-in-out infinite; }
+@media (min-width: 1536px) { .coin-hero { width: 420px; right: -90px; top: 1.5rem; opacity: .95; } }
+.coin-mini { width: 22px; height: 22px; flex: none; filter: drop-shadow(0 0 6px rgb(245 158 11 / 0.5)); animation: wobble 4s ease-in-out infinite; }
+@keyframes wobble { 0%,100% { transform: rotate(-6deg) scale(1); } 50% { transform: rotate(6deg) scale(1.05); } }
+.coin-glint { animation: coinglint 5s ease-in-out infinite; }
+@keyframes coinglint { 0%, 50% { transform: translateX(0); } 100% { transform: translateX(340px); } }
+@media (prefers-reduced-motion: reduce) { .coin-hero, .coin-mini { animation: none; } .coin-glint { animation: none; opacity: 0; } }
