@@ -1,0 +1,3 @@
+# Hand-seeded shows. Only add a show after checking the organizer's own page; last_verified is that date.
+# Merge new batches with: python data/merge_seed.py batch.yaml --write
+[]
