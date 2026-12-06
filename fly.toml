@@ -10,6 +10,7 @@ primary_region = 'ord'
   dockerfile = 'Dockerfile'
 
 [env]
+  HIT_SITE = "comiccrawl"
   SITE_URL = 'https://comiccrawl.cloud'
 
 [http_service]
