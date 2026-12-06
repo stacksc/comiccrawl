@@ -102,6 +102,24 @@
   event_type: show
   source: seed
   source_url: https://www.albuquerquecomiccon.com
+- name: Central Florida Comic Con 2027
+  start_date: '2027-01-15'
+  end_date: '2027-01-17'
+  city: Lakeland
+  state: FL
+  zip: '33815'
+  venue: RP Funding Center
+  address: 701 West Lime Street
+  organizer: Central Florida Comic Con
+  categories:
+  - comics
+  - popculture
+  url: https://centralfloridacomiccon.com
+  series_id: central-florida-comic-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://centralfloridacomiccon.com
 - name: Wild-Con (2027)
   start_date: '2027-01-16'
   end_date: '2027-01-16'
@@ -235,6 +253,41 @@
   venue: Oregon Convention Center
   organizer: FAN EXPO HQ
   zip: '97204'
+- name: UI-Con 2027
+  start_date: '2027-02-05'
+  end_date: '2027-02-06'
+  city: Champaign
+  state: IL
+  zip: '61820'
+  venue: Illinois Conference Center
+  address: 1900 South First St
+  organizer: UI-Con
+  categories:
+  - popculture
+  - comics
+  url: http://www.ui-con.org/
+  series_id: ui-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: http://www.ui-con.org/
+- name: Farpoint 2027
+  start_date: '2027-02-05'
+  end_date: '2027-02-07'
+  city: Towson
+  state: MD
+  venue: Sheraton Baltimore North Hotel
+  organizer: Farpoint
+  categories:
+  - popculture
+  - comics
+  url: https://farpointcon.com
+  series_id: farpoint
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://farpointcon.com
+  zip: '21252'
 - name: Little Rock Anime Fest 2027
   start_date: '2027-02-06'
   end_date: '2027-02-07'
@@ -250,6 +303,58 @@
   event_type: show
   organizer: VXV Events LLC
   zip: '72205'
+- name: Anime St. Pete 2027
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  city: St. Petersburg
+  state: FL
+  zip: '33701'
+  venue: Hilton St. Petersburg Bayfront
+  organizer: Florida Comic Cons
+  categories:
+  - anime
+  url: https://floridacomiccons.thundertix.com
+  series_id: anime-st-pete
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://floridacomiccons.thundertix.com
+- name: CalComicCon 2027
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  city: Anaheim
+  state: CA
+  zip: '92802'
+  venue: Sheraton Park Hotel at the Anaheim Resort
+  address: 1855 South Harbor Boulevard
+  organizer: CalComicCon
+  categories:
+  - comics
+  - popculture
+  url: https://www.calcomiccon.com/
+  series_id: calcomiccon
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://www.calcomiccon.com/
+- name: Big Lick Comic Con 2027
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  city: Roanoke
+  state: VA
+  venue: Berglund Center
+  address: 710 Williamson Road
+  organizer: Big Lick Comic Con
+  categories:
+  - comics
+  - popculture
+  url: https://biglickcomiccon.com
+  series_id: big-lick-comic-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://biglickcomiccon.com
+  zip: '24001'
 - name: Katsucon 2027
   start_date: '2027-02-12'
   end_date: '2027-02-14'
@@ -266,6 +371,24 @@
   venue: Gaylord National Hotel and Convention Center
   zip: '20745'
   address: 201 Waterfront Street
+- name: AnimeVerse Houston 2027
+  start_date: '2027-02-12'
+  end_date: '2027-02-14'
+  city: Houston
+  state: TX
+  zip: '77054'
+  venue: NRG Center
+  address: 1 Fannin St
+  organizer: Zimmad Events
+  categories:
+  - anime
+  - popculture
+  url: https://www.eventeny.com/events/animeverse-houston-2026-28131
+  series_id: animeverse-houston
+  last_verified: '2026-12-06'
+  event_type: show
+  source: listing
+  source_url: https://www.eventeny.com/events/animeverse-houston-2026-28131
 - name: Taiyou Con 2027
   start_date: '2027-02-19'
   end_date: '2027-02-21'
@@ -282,6 +405,22 @@
   event_type: show
   source: seed
   source_url: http://www.taiyoucon.com/
+- name: Pensacon 2027
+  start_date: '2027-02-19'
+  end_date: '2027-02-21'
+  city: Pensacola
+  state: FL
+  organizer: Pensacon
+  categories:
+  - popculture
+  - comics
+  url: https://pensacon.com
+  series_id: pensacon
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://pensacon.com
+  zip: '32505'
 - name: Texoma Comic Con 2027
   start_date: '2027-02-20'
   end_date: '2027-02-21'
@@ -314,6 +453,23 @@
   event_type: show
   address: 177 Champion Dr
   zip: '16804'
+- name: Lubbock-Con 2027
+  start_date: '2027-02-27'
+  end_date: '2027-02-28'
+  city: Lubbock
+  state: TX
+  venue: Lubbock Memorial Civic Center
+  organizer: Lubbock-Con
+  categories:
+  - comics
+  - popculture
+  url: https://www.rostercon.com/en/event-convention/lubbock-con-2027
+  series_id: lubbock-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: listing
+  source_url: https://www.rostercon.com/en/event-convention/lubbock-con-2027
+  zip: '79411'
 - name: Emerald City Comic Con 2027
   start_date: '2027-03-04'
   end_date: '2027-03-07'
@@ -347,6 +503,24 @@
   event_type: show
   source: seed
   source_url: http://www.kikoricon.com/
+- name: El Paso Comic Con 2027
+  start_date: '2027-03-05'
+  end_date: '2027-03-07'
+  city: El Paso
+  state: TX
+  zip: '79901'
+  venue: El Paso Convention Center
+  address: 1 Civic Center Plaza
+  organizer: El Paso Comic Con
+  categories:
+  - comics
+  - popculture
+  url: https://elpasocomiccon.com/
+  series_id: el-paso-comic-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://elpasocomiccon.com/
 - name: FanX Salt Lake 2027 (Spring)
   start_date: '2027-03-11'
   end_date: '2027-03-13'
@@ -465,6 +639,23 @@
   venue: Greater Richmond Convention Center
   organizer: GalaxyCon
   zip: '23218'
+- name: Collective Con 2027
+  start_date: '2027-03-19'
+  end_date: '2027-03-21'
+  city: Jacksonville
+  state: FL
+  venue: Prime F. Osborn III Convention Center
+  organizer: Collective Con
+  categories:
+  - popculture
+  - comics
+  url: https://www.collectivecon.com
+  series_id: collective-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://www.collectivecon.com
+  zip: '32202'
 - name: Retromania Comic Con Loveland
   start_date: '2027-03-20'
   end_date: '2027-03-20'
@@ -566,6 +757,56 @@
   source_url: https://www.sakuracon.org/
   event_type: show
   zip: '98164'
+- name: PopCon Indy 2027
+  start_date: '2027-03-26'
+  end_date: '2027-03-28'
+  city: Indianapolis
+  state: IN
+  venue: Indiana Convention Center
+  organizer: Pop Con LLC
+  categories:
+  - popculture
+  - comics
+  url: https://popcon.us
+  series_id: popcon-indy
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://popcon.us
+  zip: '46296'
+- name: Wicked Comic Con Boston (March 2027)
+  start_date: '2027-03-27'
+  end_date: '2027-03-27'
+  city: Boston
+  state: MA
+  zip: '02210'
+  venue: Westin Boston Seaport District
+  address: 425 Summer St
+  organizer: Wicked Comic Con
+  categories:
+  - comics
+  url: https://www.wickedcomiccon.com/
+  series_id: wicked-comic-con-boston
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://www.wickedcomiccon.com/
+- name: Star Wars Celebration Los Angeles 2027
+  start_date: '2027-04-01'
+  end_date: '2027-04-04'
+  city: Los Angeles
+  state: CA
+  venue: Los Angeles Convention Center
+  organizer: Lucasfilm
+  categories:
+  - popculture
+  url: https://www.starwarscelebration.com
+  series_id: star-wars-celebration
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://www.starwarscelebration.com
+  zip: '90007'
 - name: Planet Comicon Kansas City 2027
   start_date: '2027-04-02'
   end_date: '2027-04-04'
@@ -583,6 +824,40 @@
   venue: Kansas City Convention Center (Bartle Hall)
   zip: '64105'
   address: 301 West 13th Street
+- name: Hall of Heroes Comic Con 2027
+  start_date: '2027-04-03'
+  end_date: '2027-04-04'
+  city: South Bend
+  state: IN
+  zip: '46601'
+  venue: Century Center
+  address: 120 Dr Martin Luther King Jr. Blvd
+  organizer: Hall of Heroes Museum
+  categories:
+  - comics
+  - popculture
+  url: https://hallofheroesmuseum.com/?p=1865
+  series_id: hall-of-heroes-comic-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://hallofheroesmuseum.com/?p=1865
+- name: Old School Comic Show 2027
+  start_date: '2027-04-09'
+  end_date: '2027-04-10'
+  city: Concord
+  state: NH
+  venue: Douglas N. Everett Arena
+  organizer: Little Giant Comics
+  categories:
+  - comics
+  url: https://www.oldschoolcomicshow.com
+  series_id: old-school-comic-show
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://www.oldschoolcomicshow.com
+  zip: '03303'
 - name: Dominion Toy Con 2027
   start_date: '2027-04-10'
   end_date: '2027-04-11'
@@ -616,6 +891,24 @@
   event_type: show
   source: seed
   source_url: https://www.missouricomiccon.com
+- name: PalmCon South 2027
+  start_date: '2027-04-10'
+  end_date: '2027-04-10'
+  city: Delray Beach
+  state: FL
+  zip: '33446'
+  venue: South County Civic Center
+  address: 16700 Jog Rd
+  organizer: PalmCon
+  categories:
+  - comics
+  - popculture
+  url: https://www.eventeny.com/events/palmcon-south-2027-29790
+  series_id: palmcon-south
+  last_verified: '2026-12-06'
+  event_type: show
+  source: listing
+  source_url: https://www.eventeny.com/events/palmcon-south-2027-29790
 - name: Amazing Comic Con Las Vegas 2027
   start_date: '2027-04-16'
   end_date: '2027-04-18'
@@ -650,6 +943,41 @@
   event_type: show
   source: listing
   source_url: https://comicsxf.com/tag/super-jersey-comic-expo
+- name: St. Pete Comic Con 2027
+  start_date: '2027-04-17'
+  end_date: '2027-04-18'
+  city: St. Petersburg
+  state: FL
+  zip: '33701'
+  venue: Hilton St. Petersburg Bayfront
+  address: 333 1st Street SE
+  organizer: Florida Comic Cons
+  categories:
+  - comics
+  - popculture
+  url: https://floridacomiccons.thundertix.com/events/263716
+  series_id: st-pete-comic-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://floridacomiccons.thundertix.com/events/263716
+- name: MoCCA Arts Festival 2027
+  start_date: '2027-04-17'
+  end_date: '2027-04-18'
+  city: New York
+  state: NY
+  zip: '10011'
+  venue: Metropolitan Pavilion
+  address: 125 W 18th St
+  organizer: Society of Illustrators
+  categories:
+  - comics
+  url: https://www.moccafest.org
+  series_id: mocca-arts-festival
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://www.moccafest.org
 - name: Awesome Con 2027
   start_date: '2027-04-23'
   end_date: '2027-04-25'
@@ -666,6 +994,24 @@
   event_type: show
   venue: Walter E. Washington Convention Center
   zip: '20436'
+- name: South Texas Comic Con 2027
+  start_date: '2027-04-23'
+  end_date: '2027-04-25'
+  city: McAllen
+  state: TX
+  venue: McAllen Convention Center
+  address: 700 Convention Center Blvd
+  organizer: South Texas Comic Con
+  categories:
+  - comics
+  - popculture
+  url: https://www.southtexascomiccon.com
+  series_id: south-texas-comic-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://www.southtexascomiccon.com
+  zip: '78501'
 - name: Chicago Toy Show (April 2027)
   start_date: '2027-04-25'
   end_date: '2027-04-25'
@@ -699,6 +1045,24 @@
   event_type: show
   venue: McCormick Place
   zip: '60608'
+- name: Saratoga Comic Con (Spring 2027)
+  start_date: '2027-05-01'
+  end_date: '2027-05-02'
+  city: Saratoga Springs
+  state: NY
+  zip: '12866'
+  venue: Saratoga Springs City Center
+  address: 522 Broadway
+  organizer: Saratoga Comic Con
+  categories:
+  - comics
+  - popculture
+  url: https://saratogacomiccon.com
+  series_id: saratoga-comic-con
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://saratogacomiccon.com
 - name: Motor City Comic Con 2027
   start_date: '2027-05-14'
   end_date: '2027-05-16'
@@ -1052,6 +1416,23 @@
   organizer: Heritage Event Company
   venue: Dripping Springs Ranch Park Event Center
   zip: '78620'
+- name: 3 Rivers Comicon 2027
+  start_date: '2027-06-26'
+  end_date: '2027-06-27'
+  city: Pittsburgh
+  state: PA
+  venue: David L. Lawrence Convention Center
+  organizer: 3 Rivers Comicon
+  categories:
+  - comics
+  - popculture
+  url: https://3riverscomicon.com
+  series_id: 3-rivers-comicon
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://3riverscomicon.com
+  zip: '15212'
 - name: Anime Expo 2027
   start_date: '2027-07-02'
   end_date: '2027-07-05'
