@@ -11,6 +11,7 @@ primary_region = 'ord'
 
 [env]
   HIT_SITE = "comiccrawl"
+  HIT_GEO = "1"
   SITE_URL = 'https://comiccrawl.cloud'
 
 [http_service]
